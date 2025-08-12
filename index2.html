@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Output Example</title>
+</head>
+<body>
+
+  <h3>innerHTML Output:</h3>
+  <p id="demo"></p>
+  <p id="demo1"></p>
+  <p id="demo2"></p>
+
+  <script>
+    let text = "Hello UPHSD";  // String written inside quotes
+
+    // innerHTML
+    document.getElementById("demo").innerHTML = text;
+
+    // console.log
+    console.log("text: " + text);
+
+    // document.write
+    document.write("<h3>document.write Output:</h3>");
+    document.write(text + "<br>");
+
+    let x1 = 34.00;
+    let x2 = 34;
+    let x3 = 3.14;
+
+    // innerHTML
+    document.getElementById("demo1").innerHTML =
+      x1 + "<br>" + x2 + "<br>" + x3;
+
+    // console.log
+    console.log("x1:", x1);
+    console.log("x2:", x2);
+    console.log("x3:", x3);
+
+    // document.write
+    document.write(x1 + "<br>" + x2 + "<br>" + x3 + "<br>");
+
+    let x = 5;
+    let isEqual = (x == 8);
+
+    // innerHTML
+    document.getElementById("demo2").innerHTML = isEqual;
+
+    // console.log
+    console.log("x == 8:", isEqual);
+
+    // document.write
+    document.write("x == 8: " + isEqual + "<br>");
+  </script>
+
+</body>
+</html>
